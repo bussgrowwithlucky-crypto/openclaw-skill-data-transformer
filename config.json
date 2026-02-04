@@ -1,0 +1,9 @@
+{
+  "name": "data-transformer",
+  "version": "1.0.0",
+  "description": "Convert between JSON, CSV, YAML formats",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
